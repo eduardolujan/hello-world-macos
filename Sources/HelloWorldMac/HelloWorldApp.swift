@@ -6,5 +6,15 @@ struct HelloWorldApp: App {
         WindowGroup("Hello World") {
             ContentView()
         }
+
+        Window("Acerca de Hello World", id: "about") {
+            AboutView()
+        }
+        .windowResizability(.contentSize)
+        .defaultPosition(.center)
+
+        Settings {
+            SettingsView()
+        }
     }
 }

@@ -1,7 +1,10 @@
 import SwiftUI
+import HelloWorldCore
 
 struct ContentView: View {
-    @State private var count = 0
+    @Environment(\.openWindow) private var openWindow
+    @AppStorage("showCounter") private var showCounter = true
+    @State private var counter = Counter()
 
     var body: some View {
         VStack(spacing: 16) {
@@ -12,12 +15,28 @@ struct ContentView: View {
             Text("Hecho con SwiftUI")
                 .foregroundStyle(.secondary)
 
-            Button("Clics: \(count)") {
-                count += 1
+            if showCounter {
+                Button("Clics: \(counter.count)") {
+                    counter.increment()
+                }
+                .buttonStyle(.borderedProminent)
+
+                Button("Reiniciar") {
+                    counter.reset()
+                }
+                .buttonStyle(.link)
             }
-            .buttonStyle(.borderedProminent)
         }
         .padding(40)
         .frame(minWidth: 420, minHeight: 260)
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                Button {
+                    openWindow(id: "about")
+                } label: {
+                    Label("Acerca de", systemImage: "info.circle")
+                }
+            }
+        }
     }
 }
