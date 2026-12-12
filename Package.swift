@@ -7,9 +7,19 @@ let package = Package(
         .macOS(.v13)
     ],
     targets: [
+        .target(
+            name: "HelloWorldCore",
+            path: "Sources/HelloWorldCore"
+        ),
         .executableTarget(
             name: "HelloWorldMac",
+            dependencies: ["HelloWorldCore"],
             path: "Sources/HelloWorldMac"
+        ),
+        .testTarget(
+            name: "HelloWorldCoreTests",
+            dependencies: ["HelloWorldCore"],
+            path: "Tests/HelloWorldCoreTests"
         )
     ]
 )
