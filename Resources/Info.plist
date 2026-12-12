@@ -6,6 +6,8 @@
 	<string>es</string>
 	<key>CFBundleExecutable</key>
 	<string>HelloWorldMac</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.eduardolujan.helloworldmac</string>
 	<key>CFBundleInfoDictionaryVersion</key>
