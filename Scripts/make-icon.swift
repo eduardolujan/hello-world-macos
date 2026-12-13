@@ -1,8 +1,8 @@
 import AppKit
 
-// Genera un icono simple (fondo degradado + emoji) en todos los tamaños
-// que necesita un .iconset, listo para iconutil.
-// Uso: swift Scripts/make-icon.swift [carpeta_salida]
+// Generates a simple icon (gradient background + emoji) at every size
+// an .iconset needs, ready for iconutil.
+// Usage: swift Scripts/make-icon.swift [output_folder]
 
 let outputDir = CommandLine.arguments.count > 1
     ? URL(fileURLWithPath: CommandLine.arguments[1])

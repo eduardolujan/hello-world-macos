@@ -12,16 +12,16 @@ struct ContentView: View {
                 .font(.largeTitle)
                 .fontWeight(.bold)
 
-            Text("Hecho con SwiftUI")
+            Text("Made with SwiftUI")
                 .foregroundStyle(.secondary)
 
             if showCounter {
-                Button("Clics: \(counter.count)") {
+                Button("Clicks: \(counter.count)") {
                     counter.increment()
                 }
                 .buttonStyle(.borderedProminent)
 
-                Button("Reiniciar") {
+                Button("Reset") {
                     counter.reset()
                 }
                 .buttonStyle(.link)
@@ -34,7 +34,7 @@ struct ContentView: View {
                 Button {
                     openWindow(id: "about")
                 } label: {
-                    Label("Acerca de", systemImage: "info.circle")
+                    Label("About", systemImage: "info.circle")
                 }
             }
         }

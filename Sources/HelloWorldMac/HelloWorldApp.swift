@@ -7,7 +7,7 @@ struct HelloWorldApp: App {
             ContentView()
         }
 
-        Window("Acerca de Hello World", id: "about") {
+        Window("About Hello World", id: "about") {
             AboutView()
         }
         .windowResizability(.contentSize)

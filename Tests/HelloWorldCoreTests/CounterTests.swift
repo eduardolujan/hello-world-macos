@@ -3,17 +3,17 @@ import Testing
 
 @Suite("Counter")
 struct CounterTests {
-    @Test("Empieza en cero")
+    @Test("Starts at zero")
     func startsAtZero() {
         #expect(Counter().count == 0)
     }
 
-    @Test("Un valor inicial negativo se limita a cero")
+    @Test("A negative initial value is clamped to zero")
     func negativeStartIsClampedToZero() {
         #expect(Counter(count: -5).count == 0)
     }
 
-    @Test("Incrementa")
+    @Test("Increments")
     func increment() {
         var counter = Counter()
         counter.increment()
@@ -21,14 +21,14 @@ struct CounterTests {
         #expect(counter.count == 2)
     }
 
-    @Test("Decrementa sin bajar de cero")
+    @Test("Decrements without going below zero")
     func decrementStopsAtZero() {
         var counter = Counter()
         counter.decrement()
         #expect(counter.count == 0)
     }
 
-    @Test("Reinicia")
+    @Test("Resets")
     func reset() {
         var counter = Counter(count: 5)
         counter.reset()

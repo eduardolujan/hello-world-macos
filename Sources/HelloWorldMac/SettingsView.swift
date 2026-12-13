@@ -5,7 +5,7 @@ struct SettingsView: View {
 
     var body: some View {
         Form {
-            Toggle("Mostrar el contador", isOn: $showCounter)
+            Toggle("Show counter", isOn: $showCounter)
         }
         .padding(20)
         .frame(width: 320)

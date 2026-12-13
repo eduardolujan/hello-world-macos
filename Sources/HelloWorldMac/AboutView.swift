@@ -11,10 +11,10 @@ struct AboutView: View {
                 .font(.title)
                 .fontWeight(.bold)
 
-            Text("Versión 1.0.0")
+            Text("Version 1.0.0")
                 .foregroundStyle(.secondary)
 
-            Text("App de ejemplo para macOS con SwiftUI y SwiftPM.")
+            Text("Sample macOS app built with SwiftUI and SwiftPM.")
                 .multilineTextAlignment(.center)
                 .foregroundStyle(.secondary)
         }
